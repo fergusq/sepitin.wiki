@@ -1,3 +1,3 @@
-Welcome to the sepitin wiki!
+Welcome to the SEPITIN wiki pages!
 
-Bookkeeping here:
+[Bookkeeping here](https://github.com/fergusq/sepitin/wiki/Work-hours-&-bookkeeping)
